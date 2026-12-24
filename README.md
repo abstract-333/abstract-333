@@ -1,10 +1,3 @@
-# Who am I?
-You expect me to write about myself...
-
-No. Go explore...
-
-Okay, fine, fine, take this:
-
 ## `I` Phoenician Transliteration Tool
 
 Convert Arabic or English text into Phoenician script.
